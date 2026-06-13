@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Entrar — SumTime</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;600;800&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body data-barba="wrapper">
+    <nav class="nav">
+      <a href="/" class="nav-brand" aria-label="SumTime inicio">
+        <svg class="nav-logo" viewBox="0 0 100 100" aria-hidden="true">
+          <circle class="lc-face" cx="50" cy="50" r="40" />
+          <path class="lc-slice" d="M50 50 L50 12 A38 38 0 0 1 76.9 23.1 Z" />
+          <line class="lc-hand" x1="50" y1="50" x2="27" y2="37" />
+          <line class="lc-hand" x1="50" y1="50" x2="59" y2="34" />
+        </svg>
+        <span class="nav-word">SUM<em>TIME</em></span>
+      </a>
+      <div class="nav-links">
+        <a href="/">Inicio</a>
+        <a href="/nosotros.html">Nosotros</a>
+        <a class="nav-auth" href="/login.html">Iniciar sesión</a>
+      </div>
+    </nav>
+
+    <div class="wipe" aria-hidden="true"></div>
+    <div class="iris" aria-hidden="true"></div>
+
+    <main data-barba="container" data-barba-namespace="login" data-theme="light">
+      <section class="login">
+        <div class="login-stage">
+          <svg class="login-clock" viewBox="0 0 100 100" aria-hidden="true">
+            <circle class="lc-face" cx="50" cy="50" r="40" />
+            <line class="lc-tick" x1="50" y1="14" x2="50" y2="21" />
+            <line class="lc-tick" x1="86" y1="50" x2="79" y2="50" />
+            <line class="lc-tick" x1="50" y1="86" x2="50" y2="79" />
+            <line class="lc-tick" x1="14" y1="50" x2="21" y2="50" />
+            <path class="lc-slice" d="M50 50 L50 12 A38 38 0 0 1 76.9 23.1 Z" />
+            <g class="lc-plus">
+              <line x1="60" y1="22" x2="60" y2="32" />
+              <line x1="55" y1="27" x2="65" y2="27" />
+            </g>
+            <line class="lc-hand lc-hand--min" x1="50" y1="50" x2="50" y2="16" />
+            <line class="lc-hand lc-hand--hour" x1="50" y1="50" x2="50" y2="27" />
+            <circle class="lc-pin" cx="50" cy="50" r="3.5" />
+          </svg>
+          <p class="login-hint">Tu información tributaria, cifrada y solo tuya.</p>
+        </div>
+
+        <div class="login-card">
+          <h1 class="login-title">Entra y mira cuánto debes</h1>
+          <p class="login-sub">
+            Solo tu cuenta de Google. Un clic y verás tu situación ante la SUNAT.
+          </p>
+
+          <button class="g-btn" type="button">
+            <svg class="g-ico" viewBox="0 0 24 24" aria-hidden="true">
+              <path
+                fill="currentColor"
+                d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z"
+              />
+              <path
+                fill="currentColor"
+                d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z"
+              />
+              <path
+                fill="currentColor"
+                d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l2.85-2.22.81-.62z"
+              />
+              <path
+                fill="currentColor"
+                d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z"
+              />
+            </svg>
+            <span class="g-label">Continuar con Google</span>
+            <svg class="g-spin" viewBox="0 0 24 24" aria-hidden="true">
+              <path fill="currentColor" d="M12 12 L12 3 A9 9 0 0 1 18.36 5.64 Z" />
+            </svg>
+            <svg class="g-check" viewBox="0 0 24 24" aria-hidden="true">
+              <polyline points="5 13 10 18 19 7" />
+            </svg>
+          </button>
+          <p class="login-note">Solo Google. Sin contraseñas que olvidar.</p>
+
+          <div class="chooser" role="dialog" aria-label="Elige una cuenta">
+            <p class="chooser-title">Elige una cuenta</p>
+            <button class="account" type="button">
+              <span class="account-chip">C</span>
+              <span class="account-info">
+                <strong>Cliente Uno</strong>
+                <em>cliente1@sumtime.pe</em>
+              </span>
+            </button>
+            <p class="chooser-note">Demo: aquí se abriría el popup real de Google.</p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
