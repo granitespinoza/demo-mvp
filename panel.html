@@ -1,0 +1,373 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mi panel — SumTime</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;600;800&display=swap"
+      rel="stylesheet"
+    />
+    <script type="module" crossorigin src="/demo-mvp/assets/main-cMpQ1uWR.js"></script>
+    <link rel="stylesheet" crossorigin href="/demo-mvp/assets/main-BQNRaLo3.css">
+  </head>
+  <body data-barba="wrapper">
+    <nav class="nav">
+      <a href="/" class="nav-brand" aria-label="SumTime inicio">
+        <svg class="nav-logo" viewBox="0 0 100 100" aria-hidden="true">
+          <circle class="lc-face" cx="50" cy="50" r="40" />
+          <path class="lc-slice" d="M50 50 L50 12 A38 38 0 0 1 76.9 23.1 Z" />
+          <line class="lc-hand" x1="50" y1="50" x2="27" y2="37" />
+          <line class="lc-hand" x1="50" y1="50" x2="59" y2="34" />
+        </svg>
+        <span class="nav-word">SUM<em>TIME</em></span>
+      </a>
+      <div class="nav-links">
+        <a href="/">Inicio</a>
+        <a href="/nosotros.html">Nosotros</a>
+        <a class="nav-auth" href="/login.html">Iniciar sesión</a>
+      </div>
+    </nav>
+
+    <div class="wipe" aria-hidden="true"></div>
+    <div class="iris" aria-hidden="true"></div>
+
+    <main data-barba="container" data-barba-namespace="panel" data-theme="light">
+      <div class="app">
+        <!-- ===== Barra lateral ===== -->
+        <aside class="sb" data-collapsed="false">
+          <div class="sb-top">
+            <a class="sb-brand" href="/" aria-label="SumTime inicio">
+              <svg class="sb-logo" viewBox="0 0 100 100" aria-hidden="true">
+                <circle class="lc-face" cx="50" cy="50" r="40" />
+                <path class="lc-slice" d="M50 50 L50 12 A38 38 0 0 1 76.9 23.1 Z" />
+                <line class="lc-hand" x1="50" y1="50" x2="27" y2="37" />
+                <line class="lc-hand" x1="50" y1="50" x2="59" y2="34" />
+              </svg>
+              <span class="sb-brandtext">SUM<em>TIME</em></span>
+            </a>
+            <button class="sb-toggle" type="button" aria-label="Colapsar menú">‹</button>
+          </div>
+
+          <p class="sb-label">Plataforma</p>
+          <nav class="sb-nav">
+            <button class="sb-item is-active" type="button" data-view="resumen">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg>
+              <span>Resumen</span>
+            </button>
+            <button class="sb-item" type="button" data-view="servicios">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><line x1="8" y1="6" x2="21" y2="6"/><line x1="8" y1="12" x2="21" y2="12"/><line x1="8" y1="18" x2="21" y2="18"/><line x1="3.5" y1="6" x2="4" y2="6"/><line x1="3.5" y1="12" x2="4" y2="12"/><line x1="3.5" y1="18" x2="4" y2="18"/></svg>
+              <span>Servicios</span>
+            </button>
+            <button class="sb-item" type="button" data-view="clientes">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3.2"/><path d="M3.5 20a5.5 5.5 0 0 1 11 0"/><path d="M16 6.5a3 3 0 0 1 0 6"/><path d="M17 14.6a5.5 5.5 0 0 1 3.5 5.4"/></svg>
+              <span>Clientes</span>
+            </button>
+            <button class="sb-item" type="button" data-view="recibos">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h9l4 4v14H6z"/><line x1="9" y1="11" x2="16" y2="11"/><line x1="9" y1="15" x2="16" y2="15"/></svg>
+              <span>Recibos</span>
+            </button>
+            <button class="sb-item" type="button" data-view="declaracion">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="4" width="14" height="17" rx="1.5"/><path d="M9 9l1.5 1.5L13 8"/><line x1="9" y1="14" x2="15" y2="14"/><line x1="9" y1="17" x2="13" y2="17"/></svg>
+              <span>Declaraciones</span>
+            </button>
+            <button class="sb-item" type="button" data-view="asistente">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H9l-4 4z"/><line x1="8" y1="9" x2="16" y2="9"/><line x1="8" y1="12.5" x2="13" y2="12.5"/></svg>
+              <span>Asistente</span>
+            </button>
+          </nav>
+
+          <p class="sb-label">Tu cuenta</p>
+          <nav class="sb-nav sb-nav--sec">
+            <button class="sb-item" type="button" data-view="perfil">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><line x1="4" y1="8" x2="20" y2="8"/><circle cx="9" cy="8" r="2.4"/><line x1="4" y1="16" x2="20" y2="16"/><circle cx="15" cy="16" r="2.4"/></svg>
+              <span>Mi perfil</span>
+            </button>
+          </nav>
+
+          <div class="sb-bottom">
+            <label class="sb-demo">
+              <span class="sb-demo-label">Cliente de muestra · demo</span>
+              <select class="sb-demo-select" aria-label="Cambiar cliente de muestra (modo demo)"></select>
+              <span class="sb-demo-cap">—</span>
+            </label>
+            <div class="sb-user">
+              <span class="sb-chip">C</span>
+              <span class="sb-userinfo">
+                <strong class="user-name">—</strong>
+                <em class="bind-situacion">Independiente 4ta</em>
+              </span>
+            </div>
+            <button class="sb-salir" type="button">Cerrar sesión</button>
+          </div>
+        </aside>
+
+        <!-- ===== Área de trabajo ===== -->
+        <div class="ws">
+          <header class="ws-top">
+            <button class="ws-burger" type="button" aria-label="Abrir menú">☰</button>
+            <div class="ws-titlewrap">
+              <p class="ws-kicker">
+                Junio 2026 · <span class="bind-rubro">Abogado/a</span> ·
+                <span class="bind-situacion">Independiente 4ta</span>
+              </p>
+              <h1 class="ws-title">Hola, <span class="user-name">—</span></h1>
+            </div>
+            <div class="ws-status" title="Estás al día con la SUNAT">
+              <span class="status-dot"></span><span>Al día</span>
+            </div>
+          </header>
+
+          <!-- Vista: Resumen -->
+          <section class="view" data-view="resumen">
+            <div class="estado-banner rise">
+              <div class="estado-main">
+                <p class="semaforo-label">Este mes, según lo que registraste,</p>
+                <p class="semaforo-estado">—</p>
+                <p class="semaforo-detalle">—</p>
+              </div>
+              <div class="estado-side"><!-- cifra clave + CTA (se rinde por JS) --></div>
+            </div>
+
+            <div class="cards-3"><!-- 3 tarjetas (se rinden por JS) --></div>
+
+            <div class="asistente rise">
+              <p class="asistente-tag">Asistente SumTime</p>
+              <p class="asistente-msg">—</p>
+            </div>
+
+            <h2 class="view-sub rise">Pendientes</h2>
+            <ul class="pend"><!-- se rinde por JS (cada item navega a su sección) --></ul>
+          </section>
+
+          <!-- Vista: Servicios (mini Excel) -->
+          <section class="view" data-view="servicios" hidden>
+            <div class="view-head rise">
+              <h2>Servicios prestados</h2>
+              <button class="btn-add" type="button" data-add="servicio">+ Registrar servicio</button>
+            </div>
+            <div class="tablewrap rise">
+              <table class="data">
+                <thead>
+                  <tr><th>Fecha</th><th>Cliente</th><th>Descripción</th><th>Monto</th><th>Estado</th></tr>
+                </thead>
+                <tbody>
+                  <tr><td>12/06</td><td>Estudio Vega SAC</td><td>Asesoría legal mensual</td><td>S/ 1,800</td><td><span class="tag is-ok">Facturado</span></td></tr>
+                  <tr><td>18/06</td><td>Constructora Lima EIRL</td><td>Informe pericial</td><td>S/ 1,600</td><td><span class="tag is-ok">Facturado</span></td></tr>
+                  <tr><td>20/06</td><td>Clínica Salud+</td><td>Taller de bienestar</td><td>S/ 1,400</td><td><span class="tag is-warn">En proceso</span></td></tr>
+                  <tr><td>24/06</td><td>María Quispe</td><td>Consultoría (x3 sesiones)</td><td>S/ 900</td><td><span class="tag is-wait">Por facturar</span></td></tr>
+                  <tr><td>02/06</td><td>Bufete Ríos</td><td>Consulta puntual</td><td>S/ 700</td><td><span class="tag is-danger">No facturado</span></td></tr>
+                </tbody>
+                <tfoot>
+                  <tr><td colspan="3">Facturado en junio</td><td colspan="2">S/ 3,400</td></tr>
+                </tfoot>
+              </table>
+            </div>
+            <div class="legend rise" aria-label="Significado de los estados">
+              <span class="legend-item"><span class="tag is-ok">Facturado</span> emitido y cobrable</span>
+              <span class="legend-item"><span class="tag is-wait">Por facturar</span> pendiente de emitir</span>
+              <span class="legend-item"><span class="tag is-warn">En proceso</span> en trámite</span>
+              <span class="legend-item"><span class="tag is-danger">No facturado</span> vencido o perdido</span>
+            </div>
+            <p class="view-note rise">
+              Esta mini hoja de cálculo es la base de todo: lo que registras aquí
+              alimenta el cálculo de tu impuesto y tus recibos.
+            </p>
+            <div class="view-cta rise">
+              <button class="btn-add" type="button" data-goto="recibos">Emitir recibo →</button>
+              <span class="view-cta-note">Convierte un servicio facturado en un Recibo por Honorarios.</span>
+            </div>
+          </section>
+
+          <!-- Vista: Clientes -->
+          <section class="view" data-view="clientes" hidden>
+            <div class="view-head rise">
+              <h2>Clientes</h2>
+              <button class="btn-add" type="button" data-add="cliente">+ Nuevo cliente</button>
+            </div>
+            <div class="tablewrap rise">
+              <table class="data">
+                <thead>
+                  <tr><th>Cliente</th><th>RUC / DNI</th><th>Tipo</th><th>Facturado (año)</th></tr>
+                </thead>
+                <tbody>
+                  <tr><td>Estudio Vega SAC</td><td>20512345678</td><td>Empresa · retiene 8 %</td><td>S/ 8,400</td></tr>
+                  <tr><td>Constructora Lima EIRL</td><td>20600112233</td><td>Empresa · retiene 8 %</td><td>S/ 7,200</td></tr>
+                  <tr><td>Clínica Salud+</td><td>20512000111</td><td>Empresa · retiene 8 %</td><td>S/ 3,600</td></tr>
+                  <tr><td>María Quispe</td><td>45678912</td><td>Persona · no retiene</td><td>S/ 2,400</td></tr>
+                </tbody>
+                <tfoot>
+                  <tr><td colspan="3">Acumulado del año</td><td>S/ 21,600</td></tr>
+                </tfoot>
+              </table>
+            </div>
+          </section>
+
+          <!-- Vista: Recibos -->
+          <section class="view" data-view="recibos" hidden>
+            <div class="view-head rise">
+              <h2>Recibos por Honorarios</h2>
+              <button class="btn-add" type="button" data-add="recibo">+ Emitir RHE</button>
+            </div>
+            <div class="tablewrap rise">
+              <table class="data">
+                <thead>
+                  <tr><th>N.º</th><th>Fecha</th><th>Cliente</th><th>Monto</th><th>Retención</th><th>Estado</th></tr>
+                </thead>
+                <tbody>
+                  <tr><td>E001-0042</td><td>12/06</td><td>Estudio Vega SAC</td><td>S/ 1,800</td><td>S/ 144</td><td><span class="tag is-ok">Emitido</span></td></tr>
+                  <tr><td>E001-0043</td><td>18/06</td><td>Constructora Lima EIRL</td><td>S/ 1,600</td><td>S/ 128</td><td><span class="tag is-ok">Emitido</span></td></tr>
+                  <tr><td>—</td><td>24/06</td><td>María Quispe</td><td>S/ 900</td><td>—</td><td><span class="tag is-wait">Por emitir</span></td></tr>
+                </tbody>
+              </table>
+            </div>
+            <p class="view-note rise">
+              A las empresas que pagan más de S/ 1,500 les corresponde retenerte
+              el 8 %; a María (persona natural) no. SumTime arma el recibo y tú confirmas.
+            </p>
+          </section>
+
+          <!-- Vista: Declaraciones -->
+          <section class="view" data-view="declaracion" hidden>
+            <div class="view-head rise"><h2>Declaraciones</h2></div>
+
+            <article class="decl-card rise">
+              <div class="decl-card-top">
+                <div>
+                  <p class="ws-kicker">Periodo · Junio 2026</p>
+                  <p class="semaforo-estado decl-estado">—</p>
+                </div>
+                <span class="decl-badge">—</span>
+              </div>
+              <p class="semaforo-detalle decl-detalle">—</p>
+              <ul class="decl-pos"><!-- posicionamiento (se rinde por JS) --></ul>
+              <div class="progress">
+                <div class="bar"><div class="bar-fill"></div></div>
+                <div class="progress-legend"></div>
+              </div>
+              <div class="decl-actions"><!-- enviar / ver constancia (se rinde por JS) --></div>
+            </article>
+
+            <div class="asistente rise">
+              <p class="asistente-tag">Proyección a diciembre</p>
+              <p class="asistente-msg">—</p>
+            </div>
+
+            <div class="view-head rise">
+              <h2 class="view-sub">Historial de declaraciones</h2>
+              <button class="btn-add" type="button" data-add-decl>+ Agregar declaración</button>
+            </div>
+            <div class="tablewrap rise">
+              <table class="data">
+                <thead>
+                  <tr><th>Periodo</th><th>Base</th><th>Impuesto</th><th>A pagar</th><th>Estado</th><th aria-label="Acciones"></th></tr>
+                </thead>
+                <tbody><!-- historial (se rinde por JS) --></tbody>
+              </table>
+            </div>
+          </section>
+
+          <!-- Vista: Asistente -->
+          <section class="view" data-view="asistente" hidden>
+            <div class="view-head rise"><h2>Asistente tributario</h2></div>
+            <div class="chat">
+              <p class="msg bot rise">
+                Hola, Cliente Uno. Pregúntame lo que quieras sobre tu situación de
+                4ta categoría.
+              </p>
+              <p class="msg user rise">¿Me conviene suspender las retenciones?</p>
+              <p class="msg bot rise">
+                Sí. Proyectas cerrar el año cerca de S/ 43,200, por debajo del
+                límite de S/ 48,125, pero las empresas te retienen el 8 % en cada
+                recibo. Con el Formulario 1609 dejarían de hacerlo y tendrías ese
+                dinero antes. ¿Lo tramitamos?
+              </p>
+            </div>
+            <form class="chat-input rise" onsubmit="return false">
+              <input type="text" placeholder="Escribe tu duda tributaria… (demo)" disabled />
+              <button class="btn-add" type="button">Enviar</button>
+            </form>
+          </section>
+
+          <!-- Vista: Mi perfil (personalización) -->
+          <section class="view" data-view="perfil" hidden>
+            <div class="view-head rise"><h2>Mi perfil</h2></div>
+            <p class="view-note rise">
+              Adapta SumTime a tu caso. Cambiamos los ejemplos y los consejos según
+              tu rubro y tu situación ante la SUNAT.
+            </p>
+
+            <div class="field rise">
+              <h3 class="field-label">¿A qué te dedicas?</h3>
+              <div class="chips" data-group="rubro">
+                <button class="chip" type="button" data-value="Abogado/a">Abogado/a</button>
+                <button class="chip" type="button" data-value="Psicólogo/a">Psicólogo/a</button>
+                <button class="chip" type="button" data-value="Diseñador/a">Diseñador/a</button>
+                <button class="chip" type="button" data-value="Médico/a">Médico/a</button>
+                <button class="chip" type="button" data-value="Ingeniero/a">Ingeniero/a</button>
+                <button class="chip" type="button" data-value="Consultor/a">Consultor/a</button>
+                <button class="chip" type="button" data-value="Otro">Otro</button>
+              </div>
+            </div>
+
+            <div class="field rise">
+              <h3 class="field-label">¿Cuál es tu situación ante la SUNAT?</h3>
+              <div class="sit-grid" data-group="situacion">
+                <button class="sit" type="button" data-value="A">
+                  <strong>Independiente 4ta</strong>
+                  <span>Solo emito Recibos por Honorarios.</span>
+                </button>
+                <button class="sit" type="button" data-value="B">
+                  <strong>Con suspensión vigente</strong>
+                  <span>Ya tramité el Formulario 1609.</span>
+                </button>
+                <button class="sit" type="button" data-value="C">
+                  <strong>Mixto 4ta + 5ta</strong>
+                  <span>Además estoy en planilla.</span>
+                </button>
+              </div>
+            </div>
+
+            <div class="asistente rise">
+              <p class="asistente-tag">Cómo te afecta</p>
+              <p class="asistente-msg bind-explica">—</p>
+            </div>
+          </section>
+        </div>
+      </div>
+
+      <!-- Modal de registro (servicio / cliente / recibo) -->
+      <div class="modal" hidden>
+        <div class="modal-backdrop" data-close></div>
+        <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+          <div class="modal-head">
+            <h2 class="modal-title" id="modal-title">—</h2>
+            <button class="modal-close" type="button" data-close aria-label="Cerrar">✕</button>
+          </div>
+          <form class="modal-form" novalidate></form>
+        </div>
+      </div>
+
+      <!-- Modal del documento (constancia de declaración) -->
+      <div class="docmodal" hidden>
+        <div class="modal-backdrop" data-close></div>
+        <div class="doc-card" role="dialog" aria-modal="true" aria-label="Constancia de declaración">
+          <div class="doc-toolbar">
+            <span class="doc-toolbar-title">Constancia de declaración</span>
+            <div class="doc-toolbar-actions">
+              <button class="cta cta--sm" type="button" data-doc-print>Imprimir</button>
+              <button class="btn-add" type="button" data-doc-download>Descargar</button>
+              <button class="modal-close" type="button" data-close aria-label="Cerrar">✕</button>
+            </div>
+          </div>
+          <div class="doc-scroll"><div class="doc-paper"></div></div>
+        </div>
+      </div>
+
+      <div class="toast" role="status" aria-live="polite" hidden></div>
+    </main>
+
+  </body>
+</html>
